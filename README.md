@@ -4,21 +4,21 @@
 
 手机和电脑浏览器都能玩，无需登录。浏览器允许时，进度保存在当前设备的本地存储里。离线包解压后请用浏览器打开 `index.html`。
 
-## 02　我爹的命，差一个逗号
+## 02　翻案，不许改一个字
 
-[![雨夜，沈舟的女儿提笔俯看案卷](comma-cover.webp)](https://hbbopenai-dev.github.io/learn-by-play/comma/)
+[![雨夜，少女提笔俯看案卷](comma-cover.webp)](https://hbbopenai-dev.github.io/learn-by-play/comma/)
 
-天亮前，爹就要被问斩。你有一张门令、一张路条和一份口供。一个字也不能改，你能救他吗？
+口供一字不差，认罪的却换了人。你手里只有一张门令、一张路条和一份口供。天亮前，能只靠标点找出窃贼吗？
 
 点字缝换标点，留空就连读。落印后看守门人开不开门，伙计往哪条路跑，掌柜到底指认了谁。结案后换一夜再审，留意这次是谁在问话。
 
 <img src="comma-qr.png" width="164" alt="手机扫码直接玩第二集">
 
-[在线玩第二集](https://hbbopenai-dev.github.io/learn-by-play/comma/) · [下载离线版](https://github.com/hbbopenai-dev/learn-by-play/releases/tag/comma-v1.0.0) · [固定首发版](https://hbbopenai-dev.github.io/learn-by-play/comma/v1.0.0/)
+[在线玩第二集](https://hbbopenai-dev.github.io/learn-by-play/comma/) · [下载离线版](https://github.com/hbbopenai-dev/learn-by-play/releases/tag/comma-v1.0.1) · [固定版本 v1.0.1](https://hbbopenai-dev.github.io/learn-by-play/comma/v1.0.1/)
 
 ### 第二集创作说明
 
-故事、案件与人物均为虚构。游戏采用现代标点，按预设读法判断。插画使用 OpenAI 图像生成工具，六段音效剪自本工作区作品《一岁》的 Sound 原创拟音。Court Ink 是为本集制作的 Noto Serif SC 字体子集，随附 [SIL 开源字体许可证](comma/v1.0.0/OFL.txt)。
+故事、案件与人物均为虚构。游戏采用现代标点，按预设读法判断。插画使用 OpenAI 图像生成工具，六段音效剪自本工作区作品《一岁》的 Sound 原创拟音。Court Ink 是为本集制作的 Noto Serif SC 字体子集，随附 [SIL 开源字体许可证](comma/v1.0.1/OFL.txt)。
 
 ## 01　一个人出国，手机没电了
 
