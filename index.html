@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>假如你被迫学会…… · 互动游戏系列</title>
 <meta name="theme-color" content="#f8f5ec">
-<meta name="description" content="从一场没有翻译软件的旅行开始。在故事里听英语、找线索，自己做决定。">
-<meta property="og:title" content="假如你被迫学会…… · 旅行英语">
-<meta property="og:description" content="转机广播响起，手机刚好没电。只靠手里的三张纸，你能找到酒店吗？">
-<meta property="og:image" content="https://hbbopenai-dev.github.io/learn-by-play/cover.webp">
+<meta name="description" content="在雨夜里改一份口供，或在手机没电后独自转机。选一个故事，动手试试。">
+<meta property="og:title" content="假如你被迫学会…… · 断句翻案与旅行英语">
+<meta property="og:description" content="第二集《我爹的命，差一个逗号》。天亮前，你能只改标点替爹翻案吗？">
+<meta property="og:image" content="https://hbbopenai-dev.github.io/learn-by-play/comma-cover.webp">
 <meta property="og:url" content="https://hbbopenai-dev.github.io/learn-by-play/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23ffd254'/%3E%3Cpath fill='%23102c39' d='M14 9L31 20 14 31Z'/%3E%3C/svg%3E">
 <style>
@@ -16,7 +16,7 @@
 *{box-sizing:border-box}
 body,h1,h2,p,figure,ol{margin:0}
 body{max-width:1360px;padding:0 clamp(18px,5vw,80px);margin:auto}
-header,footer,.brand,.info,.stub,.action,.step,.steps{display:flex;align-items:center}
+header,footer,.brand,.info,.stub,.action{display:flex;align-items:center}
 header,footer,.stub{justify-content:space-between}
 header{padding:clamp(18px,3.3vh,36px) 1px}
 .brand{gap:14px}
@@ -29,46 +29,45 @@ button{background:none;border:0;padding:0}
 :focus-visible{outline:3px solid #df5f2e;outline-offset:5px}
 .info{gap:7px;font-size:14px;font-weight:650;min-height:44px}
 .info:hover,footer a:hover{color:var(--green);text-decoration:underline}
-main{background:#fffdf7;border-radius:24px;box-shadow:0 1px 3px #162e351f,0 16px 40px -24px #102c3950;overflow:hidden}
-.hero{position:relative;isolation:isolate;background:#0b2936;color:#fff;display:flex;align-items:center;min-height:clamp(420px,57vh,670px);padding:clamp(42px,5vw,80px)}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,30px)}
+article{background:#fffdf7;border-radius:22px;box-shadow:0 1px 3px #162e351f,0 16px 40px -24px #102c3950;overflow:hidden;display:flex;flex-direction:column}
+.hero{position:relative;isolation:isolate;background:#0b2936;color:#fff;display:flex;flex-direction:column;align-items:flex-start;min-height:clamp(380px,35vw,490px);padding:clamp(22px,2.6vw,40px)}
 .hero img,.hero:after{position:absolute;inset:0;height:100%;width:100%;z-index:-1}
-.hero img{object-fit:cover;object-position:64% 14%}
-.hero:after{content:"";background:linear-gradient(90deg,#061e2bdf,#061e2ba8 30%,transparent 70%)}
-.eyebrow{display:flex;align-items:center;gap:14px;color:var(--accent);font-weight:750;letter-spacing:.14em;font-size:15px}
-.eyebrow b{font:700 15px/1.4 ui-monospace,Consolas,monospace;letter-spacing:.07em;border:1px solid currentColor;border-radius:5px;padding:3px 9px}
-h2{font-size:clamp(42px,5vw,76px);line-height:1.14;letter-spacing:-.045em;margin:.34em 0;font-weight:900}
+.hero img{object-fit:cover;object-position:72% 22%}
+.hero:after{content:"";background:linear-gradient(80deg,#061e2be3,#061e2b80 38%,transparent 72%),linear-gradient(0deg,#04162369,transparent 55%)}
+.eyebrow{display:flex;align-items:center;gap:10px;background:#092333d9;border-radius:5px;padding:4px 11px;color:#fff;font-weight:650;letter-spacing:.12em;font-size:14px}
+.eyebrow b{font:700 14px/1.25 ui-monospace,Consolas,monospace;letter-spacing:.04em;color:var(--accent);border-right:1px solid #ffffff70;padding-right:10px}
+h2{font-size:clamp(35px,3.55vw,53px);line-height:1.18;letter-spacing:-.04em;margin:auto 0 .52em;font-weight:900;text-shadow:0 2px 15px #03131976}
 h2 span{color:var(--accent)}
-.lead{font-size:clamp(16px,1.33vw,20px);color:#fffdf8;letter-spacing:.02em;line-height:1.8}
-.action{display:inline-flex;gap:26px;background:var(--accent);color:var(--ink);text-decoration:none;font-weight:800;font-size:19px;padding:14px 26px;border-radius:100px;margin-top:30px;transition:background .2s}
+.action{gap:21px;background:var(--accent);color:var(--ink);text-decoration:none;font-weight:800;font-size:18px;padding:12px 22px;border-radius:100px;transition:background .2s}
+.action:after{content:"";position:absolute;inset:0}
 .action:hover{background:#ffdf86}
-.stub{padding:20px clamp(28px,5vw,80px);gap:32px}
-.steps{flex:auto;justify-content:space-between;list-style:none;padding:0}
-.step{gap:12px;font-size:17px;font-weight:750}
-.step svg{color:var(--green);width:32px}
-.step small{display:block;color:#566d75;font:600 11px/1.4 ui-monospace,Consolas,monospace;letter-spacing:.12em}
-.steps:before,.steps:after{content:"";flex:1;border-bottom:1px dashed #9eb6b5;margin:0 clamp(12px,2.5vw,40px)}
-.steps:before{order:2}.steps:after{order:4}.step:nth-child(1){order:1}.step:nth-child(2){order:3}.step:nth-child(3){order:5}
-figure{display:flex;align-items:center;gap:12px;padding-left:26px;border-left:1px dashed var(--line);font-size:14px;color:#365565}
+.stub{padding:21px clamp(22px,2.6vw,40px);gap:16px;flex:1}
+.stub p{font-size:clamp(15px,1.21vw,18px);line-height:1.75;font-weight:550}
+.stub a{display:inline-flex;gap:6px;align-items:center;color:var(--green);font-weight:650;font-size:14px;text-decoration:none;margin-top:11px}
+.stub a:hover{text-decoration:underline}
 figure img{outline:1px solid #d8e2de;border-radius:5px;display:block}
-footer{padding:22px 0;color:#526973;font-size:14px;gap:8px}
-footer span{display:flex;gap:7px;align-items:center}
+footer{padding:23px 1px;color:#526973;font-size:14px;gap:8px}
 dialog{max-width:min(420px,90vw);border:0;background:#fffdf7;color:var(--ink);border-radius:21px;padding:28px;box-shadow:0 20px 90px #0003}
 dialog::backdrop{background:#041c28aa}
 dialog strong{font-size:21px}dialog p{margin:14px 0;line-height:1.8}
 dialog button{float:right;padding:9px 23px;background:var(--ink);color:white;border-radius:24px}
-@media(max-width:980px){figure{display:none}.hero{padding:40px}.stub{padding:22px 32px}}
-@media(max-width:700px){
-body{padding:0 15px}header{padding:12px 2px}.brand{gap:9px}.logo{width:34px}h1{font-size:clamp(17px,5vw,22px)}.info{font-size:13px;gap:4px}.info svg{width:15px}
-main{border-radius:19px}.hero{align-items:end;min-height:clamp(442px,66svh,650px);padding:clamp(18px,6.5vw,34px);padding-top:190px}
-.hero img{object-position:79% 0}.hero:after{background:linear-gradient(0deg,#041d2b 0%,#061d2bc9 35%,#061e2b10 72%,transparent)}
-h2{font-size:clamp(34px,9.5vw,53px);margin:.32em 0}
-.lead{font-size:clamp(14px,3.85vw,17px);line-height:1.7;letter-spacing:0}
-.eyebrow,.eyebrow b{font-size:13px}.eyebrow{gap:10px;background:#082739df;border-radius:6px;width:fit-content;padding-right:10px}
-.action{margin-top:20px;padding:11px 22px;gap:18px;font-size:17px}
-.stub{padding:17px 13px}.step{flex-direction:column;gap:5px;font-size:13px;text-align:center}.step small{display:none}.step svg{width:24px}
-.steps:before,.steps:after{margin:0 8px 22px}footer{font-size:12px;padding:16px 1px;flex-wrap:wrap}
+@media(max-width:1090px){body{padding:0 3vw}.stub{padding:18px}.stub p{font-size:14px}figure img{width:76px;height:76px}}
+@media(max-width:880px){figure{display:none}.hero{min-height:335px}.hero img{object-position:76% center}}
+@media(max-width:740px){
+body{padding:0 15px;max-width:570px}header{padding:12px 2px}.brand{gap:9px}.logo{width:34px}h1{font-size:clamp(17px,5vw,22px)}.info{font-size:13px;gap:4px}.info svg{width:15px}
+main{grid-template-columns:1fr}
+article{border-radius:17px}
+.hero{min-height:clamp(219px,64vw,320px);padding:clamp(17px,5vw,25px)}
+.hero img{object-position:69% 15%}
+h2{font-size:clamp(29px,8vw,42px);margin-bottom:.45em}
+.eyebrow,.eyebrow b{font-size:12px}
+.action{padding:9px 17px;gap:14px;font-size:16px}.action svg{width:20px}
+.stub{padding:12px 19px}.stub>div{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.stub p{font-size:clamp(13px,3.5vw,16px)}.stub a{margin:0;flex-shrink:0;font-size:12px;min-height:42px;gap:3px}
+footer{font-size:12px;padding:16px 1px;flex-wrap:wrap}
 }
-@media(max-width:360px){.info svg{display:none}body{padding:0 10px}.hero{padding:165px 16px 20px}footer span{gap:4px}}
+@media(max-width:360px){.info svg,.stub svg{display:none}body{padding:0 10px}.stub{padding:12px}.stub>div{gap:5px}}
 </style>
 </head>
 <body>
@@ -80,30 +79,39 @@ h2{font-size:clamp(34px,9.5vw,53px);margin:.32em 0}
 <button class="info" onclick="document.getElementById('about').showModal()"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></svg>玩法说明</button>
 </header>
 <main>
-<section class="hero" aria-labelledby="episode">
-<img alt="夕阳照进机场大厅，拉着蓝色行李箱的旅客低头看手机。" src="cover.webp" fetchpriority="high" width="1672" height="941">
-<div>
+<article aria-labelledby="comma">
+<div class="hero">
+<img alt="雨夜，执笔的少女俯身看向案卷。" src="comma-cover.webp" width="1672" height="941">
+<p class="eyebrow"><b>EP. 02</b>断句翻案</p>
+<h2 id="comma">我爹的命，<br><span>差一个逗号</span></h2>
+<a class="action" href="comma/">打开第二集<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" stroke-width="2.4"/></svg></a>
+</div>
+<div class="stub">
+<div><p>天亮前，爹就要被问斩。<br>一个字也不能改，你能救他吗？</p>
+<a href="https://github.com/hbbopenai-dev/learn-by-play/releases/tag/comma-v1.0.0" aria-label="下载第二集离线版"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载离线版</a></div>
+<figure><img src="comma-qr.png" alt="手机扫码打开第二集" width="88" height="88"></figure>
+</div>
+</article>
+<article aria-labelledby="travel-en">
+<div class="hero">
+<img alt="夕阳照进机场大厅，旅客低头看着手机。" src="cover.webp" width="1672" height="941">
 <p class="eyebrow"><b>EP. 01</b>旅行英语</p>
-<h2 id="episode">一个人出国，<br><span>手机没电了</span></h2>
-<p class="lead">转机广播突然响起。<br>只靠手里的三张纸，你能找到酒店吗？</p>
+<h2 id="travel-en">一个人出国，<br><span>手机没电了</span></h2>
 <a class="action" href="travel-en/">打开第一集<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" stroke-width="2.4"/></svg></a>
 </div>
-</section>
 <div class="stub">
-<ol class="steps" aria-label="三段旅程">
-<li class="step"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m2 14 11 2 10-10q4-4 6-3 2 2-2 6L17 19l2 11-3 .5-4-9-6 5-3-1 5-6-6-2Z"/></svg><span><small>01 / GATE</small>听转机广播</span></li>
-<li class="step"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="8" width="22" height="20" rx="4"/><path d="M12 8V3h8v5M9 28v2m14-2v2M11 13v10m5-10v10m5-10v10"/></svg><span><small>02 / BAG</small>找回行李</span></li>
-<li class="step"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m4 15 3-8h18l3 8v10H4Zm0 0h24M3 12h2m22 0h2M8 20h2m12 0h2M7 25v4h4v-4m10 0v4h4v-4M13 7V4h6v3"/></svg><span><small>03 / TAXI</small>打车去酒店</span></li>
-</ol>
-<figure><img src="travel-en-qr.png" alt="第一集二维码" width="88" height="88"><figcaption>手机扫码<br>直接玩</figcaption></figure>
+<div><p>转机广播突然响起。<br>只靠手里的三张纸，能到酒店吗？</p>
+<a href="https://github.com/hbbopenai-dev/learn-by-play/releases/tag/travel-en-v1.0.0" aria-label="下载第一集离线版"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载离线版</a></div>
+<figure><img src="travel-en-qr.png" alt="手机扫码打开第一集" width="88" height="88"></figure>
 </div>
+</article>
 </main>
-<footer><span><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16V12a9 9 0 0 1 18 0v4M3 14h5v7H5a2 2 0 0 1-2-2Zm18 0h-5v7h3a2 2 0 0 0 2-2Z"/></svg>英语原声 · 可慢放、看字幕</span><a href="https://github.com/hbbopenai-dev/learn-by-play/releases/tag/travel-en-v1.0.0">下载离线版</a></footer>
+<footer><span>无需登录，进度保存在当前浏览器。</span><a href="https://github.com/hbbopenai-dev/learn-by-play">在 GitHub 上查看</a></footer>
 <dialog id="about" aria-labelledby="about-title">
 <strong id="about-title">怎么玩？</strong>
-<p>每一集，你都会碰上一件得自己解决的小事。第一集去滨港转机，试试没有翻译软件的一天。</p>
-<p>点「开始旅程」听英语。对照手里的凭证，选方向、认箱子、告诉司机去哪儿。没听清就重听，走错了可以回头。</p>
-<p>集齐三枚章，换一份行程再试一次。游戏不使用麦克风，进度只保存在当前浏览器。</p>
+<p>挑一个故事开始，两集可以按任意顺序玩。</p>
+<p><b>断句翻案</b>　点字缝里的方框换标点，留空就连读。落印后看门开不开、人往哪里走。结案后换一夜再审，小心线索变了。</p>
+<p><b>旅行英语</b>　打开声音，对照手里的凭证去转机、找行李、打车。没听清可以慢放、看字幕。集齐三枚章，再换一份行程。</p>
 <form method="dialog"><button>知道了</button></form>
 </dialog>
 </body>
