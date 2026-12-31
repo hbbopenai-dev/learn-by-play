@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>假如你被迫学会…… · 互动游戏系列</title>
 <meta name="theme-color" content="#f8f5ec">
-<meta name="description" content="在雨夜里改一份口供，或在手机没电后独自转机。选一个故事，动手试试。">
+<meta name="description" content="用英语点一杯拿铁，在雨夜里改一份口供，或在手机没电后独自转机。选一个故事，动手试试。">
 <meta property="og:title" content="假如你被迫学会…… · 断句翻案与旅行英语">
-<meta property="og:description" content="第二集《翻案，不许改一个字》。口供一字不差，认罪的却换了人。">
-<meta property="og:image" content="https://hbbopenai-dev.github.io/learn-by-play/comma-cover.webp">
+<meta property="og:description" content="一个人出国，我只想买一杯咖啡。店员叫了你的名字，柜台上却摆着两杯拿铁。">
+<meta property="og:image" content="https://hbbopenai-dev.github.io/learn-by-play/coffee-cover.webp">
 <meta property="og:url" content="https://hbbopenai-dev.github.io/learn-by-play/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23ffd254'/%3E%3Cpath fill='%23102c39' d='M14 9L31 20 14 31Z'/%3E%3C/svg%3E">
 <style>
@@ -52,6 +52,23 @@ dialog{max-width:min(420px,90vw);border:0;background:#fffdf7;color:var(--ink);bo
 dialog::backdrop{background:#041c28aa}
 dialog strong{font-size:21px}dialog p{margin:14px 0;line-height:1.8}
 dialog button{float:right;padding:9px 23px;background:var(--ink);color:white;border-radius:24px}
+.coffee .hero img{object-position:74% 30%}
+.coffee h2{font-size:clamp(27px,3.2vw,44px)}
+.coffee .hero:after{background:linear-gradient(0deg,#072923f5,transparent 72%),linear-gradient(70deg,#09231e96,transparent 63%)}
+@media(min-width:1120px){
+main{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.hero{min-height:clamp(365px,31vw,430px);padding:23px}
+h2{font-size:clamp(34px,2.9vw,42px)}
+.coffee h2{font-size:clamp(31px,2.6vw,36px)}
+.stub{padding:18px;gap:10px}.stub p{font-size:14px}
+figure img{width:76px;height:76px}
+}
+@media(min-width:741px) and (max-width:1119px){
+.coffee{grid-column:1/-1;display:grid;grid-template-columns:2fr 1fr}
+.coffee .hero{min-height:282px}.coffee .hero img{object-position:77% 29%}
+.coffee .stub{flex-direction:column;align-items:flex-start;justify-content:center}
+.coffee .stub figure{display:block}
+}
 @media(max-width:1090px){body{padding:0 3vw}.stub{padding:18px}.stub p{font-size:14px}figure img{width:76px;height:76px}}
 @media(max-width:880px){figure{display:none}.hero{min-height:335px}.hero img{object-position:76% center}}
 @media(max-width:740px){
@@ -61,6 +78,7 @@ article{border-radius:17px}
 .hero{min-height:clamp(219px,64vw,320px);padding:clamp(17px,5vw,25px)}
 .hero img{object-position:69% 15%}
 h2{font-size:clamp(29px,8vw,42px);margin-bottom:.45em}
+.coffee h2{font-size:clamp(26px,7.7vw,39px)}.coffee .hero{min-height:clamp(256px,73vw,344px)}
 .eyebrow,.eyebrow b{font-size:12px}
 .action{padding:9px 17px;gap:14px;font-size:16px}.action svg{width:20px}
 .stub{padding:12px 19px}.stub>div{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px}
@@ -79,6 +97,19 @@ footer{font-size:12px;padding:16px 1px;flex-wrap:wrap}
 <button class="info" onclick="document.getElementById('about').showModal()"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></svg>玩法说明</button>
 </header>
 <main>
+<article class="coffee" aria-labelledby="coffee">
+<div class="hero">
+<img alt="海港咖啡店里，店员拿着杯子和笔，等你点单。" src="coffee-cover.webp" width="1672" height="941">
+<p class="eyebrow"><b>EP. 04</b>旅行英语</p>
+<h2 id="coffee">一个人出国，<br><span>我只想买一杯咖啡</span></h2>
+<a class="action" href="coffee/">打开第四集<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" stroke-width="2.4"/></svg></a>
+</div>
+<div class="stub">
+<div><p>两杯拿铁，都写着你的名字。<br>你能问出哪杯是自己的吗？</p>
+<a href="https://github.com/hbbopenai-dev/learn-by-play/releases/tag/coffee-v1.0.0" aria-label="下载第四集离线版"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载离线版</a></div>
+<figure><img src="coffee-qr.png" alt="手机扫码打开第四集" width="88" height="88"></figure>
+</div>
+</article>
 <article aria-labelledby="comma">
 <div class="hero">
 <img alt="雨夜，执笔的少女俯身看向案卷。" src="comma-cover.webp" width="1672" height="941">
@@ -109,9 +140,10 @@ footer{font-size:12px;padding:16px 1px;flex-wrap:wrap}
 <footer><span>无需登录，进度保存在当前浏览器。</span><a href="https://github.com/hbbopenai-dev/learn-by-play">在 GitHub 上查看</a></footer>
 <dialog id="about" aria-labelledby="about-title">
 <strong id="about-title">怎么玩？</strong>
-<p>挑一个故事开始，两集可以按任意顺序玩。</p>
+<p>挑一个故事开始，各集可以按任意顺序玩。</p>
+<p><b>咖啡店点单</b>　听店员的英语，点选回应。说错了可以改口。第二天换杯咖啡，试试一句话能省去几次追问。</p>
 <p><b>断句翻案</b>　点字缝里的方框换标点，留空就连读。落印后看门开不开、人往哪里走。结案后换一夜再审，小心线索变了。</p>
-<p><b>旅行英语</b>　打开声音，对照手里的凭证去转机、找行李、打车。没听清可以慢放、看字幕。集齐三枚章，再换一份行程。</p>
+<p><b>手机没电了</b>　打开声音，对照手里的凭证去转机、找行李、打车。没听清可以慢放、看字幕。集齐三枚章，再换一份行程。</p>
 <form method="dialog"><button>知道了</button></form>
 </dialog>
 </body>

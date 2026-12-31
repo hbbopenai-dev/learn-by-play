@@ -1,8 +1,24 @@
 # 假如你被迫学会……
 
-[打开系列首页](https://hbbopenai-dev.github.io/learn-by-play/) · [第二集 · 断句翻案](https://hbbopenai-dev.github.io/learn-by-play/comma/) · [第一集 · 旅行英语](https://hbbopenai-dev.github.io/learn-by-play/travel-en/)
+[打开系列首页](https://hbbopenai-dev.github.io/learn-by-play/) · [第四集 · 咖啡店点单](https://hbbopenai-dev.github.io/learn-by-play/coffee/) · [第二集 · 断句翻案](https://hbbopenai-dev.github.io/learn-by-play/comma/) · [第一集 · 旅行英语](https://hbbopenai-dev.github.io/learn-by-play/travel-en/)
 
 手机和电脑浏览器都能玩，无需登录。浏览器允许时，进度保存在当前设备的本地存储里。离线包解压后请用浏览器打开 `index.html`。
+
+## 04　一个人出国，我只想买一杯咖啡
+
+[![滨港咖啡店，店员拿起杯子等你点单](coffee-cover.webp)](https://hbbopenai-dev.github.io/learn-by-play/coffee/)
+
+排队时，点单那句英语练了十遍。没想到，店员还有六个问题。等她叫到你的名字，柜台上却摆着两杯拿铁。
+
+打开声音，听店员说话，点选英文回应。杯子会跟着变，点错还能改口。第二天换个口味，试试能不能把六次追问变成两次。
+
+<img src="coffee-qr.png" width="164" alt="手机扫码直接玩第四集">
+
+[在线玩第四集](https://hbbopenai-dev.github.io/learn-by-play/coffee/) · [下载离线版](https://github.com/hbbopenai-dev/learn-by-play/releases/tag/coffee-v1.0.0) · [固定版本 v1.0.0](https://hbbopenai-dev.github.io/learn-by-play/coffee/v1.0.0/)
+
+### 第四集创作说明
+
+旅行英语第二篇。人物和咖啡店均为虚构。插画由 OpenAI 图像生成工具制作，动态杯子用 SVG 绘制，20 段英语使用 Sound 合成。支持重听、慢放、原文和中文提示。游戏不用麦克风，不评测发音。
 
 ## 02　翻案，不许改一个字
 
